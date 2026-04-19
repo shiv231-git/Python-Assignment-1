@@ -1,6 +1,6 @@
 num =   ["true", False]
 print(num)
-print(type(num))
+print(type(num)
 
 # We Store String, Number & Boolien In List Function- use only [] symbols
 # Replace the index values
